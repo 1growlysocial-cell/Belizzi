@@ -2,147 +2,423 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Belizzi | Menü</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+<meta name="theme-color" content="#1c120c">
+<meta name="description" content="Belizzi Coffee &amp; Lounge, Self İstanbul, Esenyurt. Menü ve masa rezervasyonu.">
+<meta property="og:title" content="Belizzi Coffee &amp; Lounge">
+<meta property="og:description" content="Menü ve WhatsApp ile masa rezervasyonu">
+<title>Belizzi | Menü ve rezervasyon</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap">
 <style>
+:root{--bg:#1c120c;--deep:#140c07;--surface:#2a1b12;--line:#4a3324;--cream:#f8ecdc;--muted:#cdb59c;--fire:#f0a24a;--ink:#2a1405;--serif:'Playfair Display',Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#1c120c;color:#f8ecdc;font:16px/1.5 system-ui,sans-serif;color-scheme:dark}
-#site{max-width:560px;margin:auto}
-#demo{background:#f0a24a;color:#2a1405;text-align:center;padding:8px;font-size:14px}
-.d{font-family:'Playfair Display',Georgia,serif;font-weight:400;color:#fff4e2;margin:0}
-.p{padding:28px 20px}
-.alt{background:#23160e}
-button,select,input{min-height:48px;font-size:16px;border-radius:10px;background:#2b1c13;color:#f8ecdc;border:1px solid #5b402d;width:100%;padding:0 12px;font-family:inherit}
-.main{background:#f0a24a;color:#2a1405;border-color:#f0a24a;font-weight:600}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.f{background:#2b1c13;border-radius:12px;padding:14px;font-size:15px}
-.f i{display:block;font-size:22px;color:#f0a24a;margin-bottom:8px}
-#cats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
-#cats button{width:auto;font-size:14px;min-height:44px}
-#cats button[aria-pressed=true]{background:#f8ecdc;color:#2a1405}
-.it{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #3d291c}
-.ic{flex:none;width:44px;height:44px;border-radius:10px;background:#3d291c;color:#f0a24a;display:flex;align-items:center;justify-content:center;font-size:20px}
-.it small{display:block}
-small,label,.m{font-size:13px;color:#cdb59c}
-.it bdi{margin-inline-start:auto;white-space:nowrap;font-weight:600;color:#ffc685}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:dark;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;color:#fff4e2;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,42px);line-height:1.15}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--fire);outline-offset:3px}
+svg{display:block}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+.sec{padding-block:64px}
+.lead{color:var(--muted);margin-top:10px;max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:8px 22px;border-radius:99px;border:1px solid #7a5638;background:rgba(28,18,12,.72);color:var(--cream);font-weight:600;text-decoration:none;text-align:center;line-height:1.2;cursor:pointer}
+.btn.fire{background:var(--fire);border-color:var(--fire);color:var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+#demo{background:var(--fire);color:var(--ink);text-align:center;padding:8px 14px;font-size:14px;line-height:1.35}
+
+/* Accueil */
+.hero{position:relative;overflow:hidden;background:var(--deep)}
+#feu{position:absolute;inset:0;width:100%;height:100%}
+.hero.photo{background-size:cover;background-position:center}
+.hero.photo::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(20,12,7,.8),rgba(20,12,7,.35) 55%,rgba(20,12,7,.9))}
+.hero>.wrap{position:relative}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.logo{font:500 27px/1.1 var(--serif);color:#fff4e2;text-decoration:none}
+.logo small{display:block;font:14px/1.4 system-ui,sans-serif;color:var(--muted)}
+.links{display:none}
+#lang{min-height:46px;border-radius:99px;border:1px solid #7a5638;background:rgba(28,18,12,.8);padding:0 14px;font-size:16px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr)}
+h1{font-size:clamp(42px,11.5vw,74px);line-height:1.06;letter-spacing:-.01em;padding-top:26px}
+.sub{font-size:18px;color:#e6d3bb;margin-top:14px;max-width:34ch}
+#scene{height:228px}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-block:20px 14px}
+#etat{display:flex;align-items:center;gap:10px;padding-bottom:24px;color:#e6d3bb;font-size:15px}
+#etat i{width:10px;height:10px;border-radius:50%;background:#8a7564;flex:none}
+#etat.on i{background:#7cc56a}
+
+/* Ambiance */
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,320px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding-bottom:10px;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;scroll-snap-align:start}
+.pic{aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:var(--deep)}
+.pic svg,.pic img{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{padding-top:14px;color:var(--muted);font-size:15px}
+figcaption strong{display:block;color:var(--cream);font-size:18px;font-weight:600}
+
+/* Menu */
+#menu{background:#23160e;scroll-margin-top:0}
+.bar{position:sticky;top:0;z-index:5;background:#23160e;margin-inline:-20px;margin-top:18px}
+#cats{display:flex;gap:8px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+#cats::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:46px;padding:0 17px;border-radius:99px;border:1px solid #5b402d;background:transparent;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--cream);border-color:var(--cream);color:var(--ink);font-weight:600}
+details{border-block:1px solid var(--line);margin-top:6px}
+summary{min-height:52px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none;font-size:15px}
+summary::-webkit-details-marker{display:none}
+summary svg{width:18px;height:18px;transition:transform .2s}
+details[open] summary svg{transform:rotate(180deg)}
+#al{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:12px}
+#al .chip[aria-pressed=true]{background:#5a2417;border-color:#e58a6a;color:#ffe2d5}
+.small{font-size:14px;color:var(--muted)}
+details .small{padding-bottom:14px}
+.cat{font-family:var(--serif);font-size:23px;font-weight:400;color:#ffc685;padding:30px 0 4px}
+#list{display:grid;grid-template-columns:minmax(0,1fr)}
+.it{display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.th{width:78px;height:78px;border-radius:14px;overflow:hidden;background:#38241a}
+.th svg,.th img{width:100%;height:100%;object-fit:cover}
+.it h4{margin:0;font-size:17px;line-height:1.3;font-weight:600}
+.it h4 span{font-weight:400;color:var(--muted);font-size:14px;white-space:nowrap}
+.it p{font-size:14px;color:var(--muted);line-height:1.45;margin-top:3px}
+.it p.a{color:#ffb99c}
+.pr{font-weight:600;color:#ffc685;white-space:nowrap;font-size:17px;line-height:1.3}
+#vide{padding:28px 0}
+#notes{padding-top:20px}
+
+/* Réservation */
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;margin-top:26px}
+.f label,.f .lb{display:block;font-size:15px;color:var(--muted);margin-bottom:6px}
+.f{margin-bottom:18px;min-width:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.in{width:100%;min-width:0;height:54px;border-radius:14px;border:1px solid #5b402d;background:var(--surface);padding:0 14px;-webkit-appearance:none;appearance:none;text-align:start}
+select.in{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cdb59c' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:18px;background-position:right 12px center}
+[dir=rtl] select.in{background-position:left 12px center}
+.step{display:grid;grid-template-columns:54px 1fr 54px;align-items:center;height:54px;border-radius:14px;border:1px solid #5b402d;background:var(--surface);text-align:center}
+.step button{height:52px;border:0;background:none;font-size:25px;color:var(--fire);cursor:pointer}
+.step output{font-weight:600;font-size:18px}
+#seat{display:flex;flex-wrap:wrap;gap:8px}
+#err{color:#ffb4a0;min-height:24px}
+.msg{align-self:start;background:var(--deep);border-radius:18px;padding:18px}
+.bub{background:#1f4a37;color:#f0fbf3;border-radius:16px 16px 4px 16px;padding:12px 14px;white-space:pre-line;margin:12px 0 16px;overflow-wrap:anywhere}
+.msg .btn{width:100%}
+
+/* Infos */
+#infos{background:#23160e}
+.igrid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;margin-top:26px}
+.igrid h3{font-size:18px;font-weight:600;margin-bottom:8px}
+.h{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.h.now{color:#ffc685;font-weight:600}
+.col{display:grid;gap:10px;margin-top:16px}
+footer{padding:30px 0 34px;color:var(--muted);font-size:14px}
+
+/* Barre du bas (téléphone) : apparaît après l'accueil */
+#dock.cache{transform:translateY(110%);visibility:hidden}
+#dock{transition:transform .25s,visibility .25s}
+#dock{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(20,12,7,.96);border-top:1px solid var(--line)}
+#dock .btn{min-height:52px;padding:4px 8px;font-size:15px}
+
+@media(min-width:900px){
+body{padding-bottom:0}
+#dock{display:none}
+.sec{padding-block:96px}
+.links{display:flex;gap:28px;margin-inline-start:auto;margin-inline-end:12px}
+.links a{text-decoration:none;padding:10px 0}.links a:hover{color:var(--fire)}
+.hgrid{grid-template-columns:1.05fr 1fr;grid-template-rows:auto auto auto auto 1fr;min-height:560px;column-gap:40px}
+.hgrid>*{grid-column:1}
+#scene{grid-column:2;grid-row:1/-1;height:auto}
+h1{padding-top:70px}
+.acts{grid-template-columns:auto auto;justify-content:start;padding-top:32px}
+.strip{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-columns:auto;overflow:visible;margin-inline:0;padding-inline:0;gap:20px}
+#list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:52px}
+.cat{grid-column:1/-1}
+.bar{margin-inline:0}#cats{padding-inline:0}
+.rgrid{grid-template-columns:1.25fr 1fr;gap:56px}
+.igrid{grid-template-columns:1fr 1fr;gap:72px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary svg,#dock{transition:none}}
 </style>
 </head>
 <body>
-<div id="site">
-<div id="demo" hidden>MAKET: örnek ürünler ve fiyatlar / Demo</div>
-<div style="display:flex;align-items:center;justify-content:space-between;padding:12px 20px">
-<div class="d" style="font-size:24px">Belizzi</div>
-<select id="lang" aria-label="Dil / Language" style="width:auto"></select></div>
-<div id="page">
-<svg viewBox="0 0 380 200" width="100%" style="display:block" aria-hidden="true">
-<rect width="380" height="200" fill="#2a180f"/><circle cx="265" cy="125" r="100" fill="#43230f"/><circle cx="265" cy="135" r="68" fill="#6b3413"/>
-<path d="M265 45C292 85 318 98 310 138C304 166 226 166 220 138C214 106 252 92 265 45Z" fill="#e0742a"/>
-<path d="M264 84C280 108 294 118 289 142C284 160 246 160 241 142C237 122 258 112 264 84Z" fill="#ffc25e"/>
-<rect y="160" width="380" height="40" fill="#160d08"/><rect x="205" y="152" width="120" height="14" rx="4" fill="#0f0906"/>
-<g fill="none" stroke="#b79f8a" stroke-width="5" stroke-linecap="round"><path d="M98 78C90 62 106 52 98 36"/><path d="M122 78C114 62 130 52 122 36"/></g>
-<path d="M146 104A18 18 0 0 1 142 140" fill="none" stroke="#e6d6c1" stroke-width="8"/>
-<path d="M70 92L78 156Q80 164 88 164L132 164Q140 164 142 156L150 92Z" fill="#fff4e2"/><ellipse cx="110" cy="92" rx="40" ry="9" fill="#e6d6c1"/><ellipse cx="110" cy="92" rx="33" ry="6" fill="#4a2513"/>
-</svg>
-<section class="p"><h1 class="d" style="font-size:34px;line-height:1.2" data-t="hero"></h1>
-<p style="color:#cdb59c" data-t="sub"></p>
-<div class="two"><button class="main" id="goM" data-t="see"></button><button id="goR" data-t="book"></button></div>
-<div class="two" style="margin-top:24px">
-<div class="f"><i class="ti ti-ball-football"></i><span data-t="match"></span></div>
-<div class="f"><i class="ti ti-dice-5"></i><span data-t="games"></span></div>
-<div class="f"><i class="ti ti-flame"></i><span data-t="fire"></span></div>
-<div class="f"><i class="ti ti-glass-full"></i><span data-t="mock"></span></div></div></section>
-<section class="p alt" id="menu"><h2 class="d" data-t="menu"></h2><div id="cats"></div><div id="list"></div><p class="m" data-t="note"></p></section>
-<section class="p" id="res"><h2 class="d" style="margin-bottom:14px" data-t="book"></h2>
-<label for="dt" data-t="date"></label><input type="date" id="dt" style="margin:4px 0 12px">
-<div class="two"><div><label for="tm" data-t="time"></label><input type="time" id="tm" value="20:00"></div>
-<div><label for="nb" data-t="ppl"></label><select id="nb"></select></div></div>
-<p id="err" aria-live="polite" style="color:#ffb4a0;min-height:24px;margin:8px 0"></p>
-<button class="main" id="send" data-t="wa"></button>
-<p id="msg" lang="tr" dir="ltr" aria-live="polite" style="color:#ffc685"></p></section>
-<section class="p alt"><h2 class="d" data-t="addr"></h2><p id="adr" dir="ltr"></p>
-<div class="two"><button id="map" data-t="map"></button><button id="ig">Instagram</button></div></section>
+<div id="demo" lang="tr" dir="ltr" hidden>MAKET: ürün, fiyat ve saatler örnektir</div>
+
+<header class="hero" id="hero">
+<canvas id="feu" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="top">
+<a class="logo" href="#hero" dir="ltr">Belizzi<small>Coffee &amp; Lounge</small></a>
+<nav class="links"><a href="#menu" data-t="menu"></a><a href="#res" data-t="book"></a><a href="#infos" data-t="visit"></a></nav>
+<select id="lang" aria-label="Dil / Language"></select>
+</div>
+<div class="hgrid">
+<h1 data-t="hero"></h1>
+<p class="sub" data-t="sub"></p>
+<div id="scene"></div>
+<div class="acts"><a class="btn fire" href="#menu" data-t="see"></a><a class="btn" href="#res" data-t="book"></a></div>
+<div id="etat"><i></i><span></span></div>
 </div></div>
+</header>
+
+<main>
+<section class="sec" id="ambiance"><div class="wrap">
+<h2 data-t="eve"></h2><div class="strip" id="strip"></div>
+</div></section>
+
+<section class="sec" id="menu"><div class="wrap">
+<h2 data-t="menu"></h2>
+<div class="bar"><div id="cats"></div></div>
+<details><summary><span data-t="filt"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div id="al"></div><p class="small" data-t="warn"></p></details>
+<div id="list" aria-live="polite"></div>
+<p class="small" id="notes" data-t="note"></p>
+</div></section>
+
+<section class="sec" id="res"><div class="wrap">
+<h2 data-t="book"></h2><p class="lead" data-t="how"></p>
+<div class="rgrid"><div>
+<div class="two">
+<div class="f"><label for="dt" data-t="date"></label><input class="in" type="date" id="dt"></div>
+<div class="f"><label for="tm" data-t="time"></label><select class="in" id="tm"></select></div>
+</div>
+<div class="f"><span class="lb" id="gl" data-t="ppl"></span><div class="step" role="group" aria-labelledby="gl"><button type="button" id="mo" aria-label="-1">−</button><output id="nb">4</output><button type="button" id="pl" aria-label="+1">+</button></div></div>
+<div class="f"><span class="lb" data-t="seat"></span><div id="seat"></div></div>
+<div class="f" style="margin-bottom:6px"><label for="nm" data-t="name"></label><input class="in" id="nm" autocomplete="name" maxlength="60"></div>
+<p id="err" role="alert"></p>
+</div>
+<div class="msg"><p class="small" data-t="prev"></p>
+<div class="bub" id="bub" lang="tr" dir="ltr"></div>
+<button class="btn fire" id="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-4.6A9 9 0 1 1 8 19.6L3 21"/><path d="M8.5 11h7M8.5 14h4"/></svg><span data-t="wa"></span></button></div>
+</div></div></section>
+
+<section class="sec" id="infos"><div class="wrap">
+<h2 data-t="visit"></h2>
+<div class="igrid"><div><h3 data-t="hours"></h3><div id="hrs"></div></div>
+<div><h3 data-t="addr"></h3><p id="adr" dir="ltr" style="text-align:start"></p><div class="col" id="cta"></div></div></div>
+</div></section>
+</main>
+<footer style="background:#23160e"><div class="wrap" dir="ltr">Belizzi Coffee &amp; Lounge, Esenyurt</div></footer>
+<nav id="dock"><a class="btn" href="#menu" data-t="menu"></a><a class="btn" id="dmap" target="_blank" rel="noopener" data-t="dir"></a><a class="btn fire" href="#res" data-t="book"></a></nav>
+
 <script>
 const S=s=>s.split('|'),$=id=>document.getElementById(id);
-// ===== À MODIFIER =====
-const MAQUETTE=true;   // false quand le café a validé le vrai menu
-const WHATSAPP='';     // ex. 905xxxxxxxxx, sans + ni espaces
+// ╔══════════════════════ À MODIFIER ══════════════════════╗
+const MAQUETTE=true;      // false quand le café a validé tout le contenu
+const WHATSAPP='';        // ex. 905xxxxxxxxx (sans + ni espaces). Vide : WhatsApp s'ouvre et demande à qui envoyer
+const TELEPHONE='';       // ex. +905xxxxxxxxx. Vide : pas de bouton « Appeler »
 const INSTAGRAM='belizzi.coffee';
 const ADRESSE='Self İstanbul, Zafer Mahallesi, 185. Sk., 34510 Esenyurt/İstanbul';
-// catégorie, prix, allergènes (m lait, e œuf, g gluten), noms : tr|en|ar|ru|de|fr|fa|es
-const I=[
-['hot',120,'',S('Türk kahvesi|Turkish coffee|قهوة تركية|Кофе по-турецки|Türkischer Mokka|Café turc|قهوه ترک|Café turco')],
-['hot',190,'m',S('Kremalı sıcak çikolata|Hot chocolate with cream|شوكولاتة ساخنة بالكريمة|Горячий шоколад со сливками|Heiße Schokolade mit Sahne|Chocolat chaud à la chantilly|شکلات داغ با خامه|Chocolate caliente con nata')],
-['mock',220,'',S('Yeşil elmalı mocktail|Green apple mocktail|موكتيل التفاح الأخضر|Моктейль «Зелёное яблоко»|Mocktail mit grünem Apfel|Mocktail pomme verte|ماکتیل سیب سبز|Mocktail de manzana verde')],
-['mock',220,'',S('Kırmızı meyveli mocktail|Red berry mocktail|موكتيل التوت الأحمر|Моктейль с красными ягодами|Mocktail mit roten Beeren|Mocktail fruits rouges|ماکتیل میوه‌های قرمز|Mocktail de frutos rojos')],
-['food',420,'gm',S('Cheeseburger|Cheeseburger|تشيز برجر|Чизбургер|Cheeseburger|Cheeseburger|چیزبرگر|Hamburguesa con queso')],
-['food',380,'gm',S('Kremalı tavuklu makarna|Creamy chicken pasta|باستا الدجاج بالكريمة|Паста с курицей в сливочном соусе|Hähnchen-Sahne-Pasta|Pâtes au poulet à la crème|پاستا مرغ خامه‌ای|Pasta con pollo y nata')],
-['sweet',150,'',S('Ateşte marshmallow|Fire-roasted marshmallows|مارشميلو مشوي على النار|Маршмеллоу на огне|Marshmallows vom Feuer|Marshmallows grillés au feu|مارشمالو روی آتش|Malvaviscos al fuego')],
-['sweet',240,'gme',S('San Sebastian cheesecake|Basque cheesecake|تشيز كيك الباسك|Баскский чизкейк|Baskischer Käsekuchen|Cheesecake basque|چیزکیک باسکی|Tarta de queso vasca')]
+// Horaires, de dimanche à samedi. null = fermé. EXEMPLES À REMPLACER
+const HORAIRES=[['10:00','02:00'],['10:00','01:00'],['10:00','01:00'],['10:00','01:00'],['10:00','01:00'],['10:00','02:00'],['10:00','02:00']];
+// Photos : nom du fichier déposé sur GitHub, ex. 'salle.jpg'. Vide : dessin
+const PHOTOS={accueil:'',feu:'',match:'',jeux:'',mocktail:''};
+// Plats. ing = ingrédients (clés de la liste ING plus bas) ; les allergènes se calculent tout seuls.
+// g = poids affiché, kcal = calories, photo = nom du fichier. noms : tr|en|ar|ru|de|fr|fa|es
+const PLATS=[
+{cat:'hot',prix:120,des:'turk',ing:'coffee sugar',nom:S('Türk kahvesi|Turkish coffee|قهوة تركية|Кофе по-турецки|Türkischer Mokka|Café turc|قهوه ترک|Café turco')},
+{cat:'hot',prix:50,des:'tea',ing:'tea',nom:S('Çay|Turkish tea|شاي تركي|Турецкий чай|Türkischer Tee|Thé turc|چای ترک|Té turco')},
+{cat:'hot',prix:170,des:'latte',ing:'coffee milk',nom:S('Latte|Latte|لاتيه|Латте|Latte|Latte|لاته|Latte')},
+{cat:'hot',prix:190,des:'choc',ing:'milk chocolate cream',nom:S('Kremalı sıcak çikolata|Hot chocolate with cream|شوكولاتة ساخنة بالكريمة|Горячий шоколад со сливками|Heiße Schokolade mit Sahne|Chocolat chaud à la chantilly|شکلات داغ با خامه|Chocolate caliente con nata')},
+{cat:'hot',prix:180,des:'salep',ing:'milk salep sugar cinnamon',nom:S('Sahlep|Salep with cinnamon|سحلب بالقرفة|Салеп с корицей|Salep mit Zimt|Salep à la cannelle|ثعلب با دارچین|Salep con canela')},
+{cat:'cold',prix:220,des:'gapple',ing:'apple lemon mint soda',nom:S('Yeşil elmalı mocktail|Green apple mocktail|موكتيل التفاح الأخضر|Моктейль «Зелёное яблоко»|Mocktail mit grünem Apfel|Mocktail pomme verte|ماکتیل سیب سبز|Mocktail de manzana verde')},
+{cat:'cold',prix:220,des:'berry',ing:'berries lemon mint soda',nom:S('Kırmızı meyveli mocktail|Red berry mocktail|موكتيل التوت الأحمر|Моктейль с красными ягодами|Mocktail mit roten Beeren|Mocktail fruits rouges|ماکتیل میوه‌های قرمز|Mocktail de frutos rojos')},
+{cat:'cold',prix:160,des:'lemon',ing:'lemon sugar mint',nom:S('Ev yapımı limonata|Homemade lemonade|ليموناضة منزلية|Домашний лимонад|Hausgemachte Limonade|Citronnade maison|لیموناد خانگی|Limonada casera')},
+{cat:'cold',prix:180,des:'iced',ing:'coffee milk',nom:S('Buzlu latte|Iced latte|لاتيه مثلج|Айс-латте|Eislatte|Latte glacé|آیس لاته|Latte helado')},
+{cat:'food',prix:420,des:'burger',g:'150 g',ing:'beef bun cheddar lettuce tomato pickles sauce',nom:S('Cheeseburger|Cheeseburger|تشيز برجر|Чизбургер|Cheeseburger|Cheeseburger|چیزبرگر|Hamburguesa con queso')},
+{cat:'food',prix:380,des:'pasta',ing:'pasta chicken cream mushroom cheese',nom:S('Kremalı tavuklu makarna|Creamy chicken pasta|باستا الدجاج بالكريمة|Паста с курицей в сливочном соусе|Hähnchen-Sahne-Pasta|Pâtes au poulet à la crème|پاستا مرغ خامه‌ای|Pasta con pollo y nata')},
+{cat:'food',prix:240,des:'tost',ing:'bread cheese sucuk',nom:S('Karışık tost|Cheese and sucuk toastie|توست بالجبن والسجق|Горячий сэндвич с сыром и суджуком|Toast mit Käse und Sucuk|Toast fromage et sucuk|تست پنیر و سوجوک|Sándwich caliente de queso y sucuk')},
+{cat:'food',prix:180,des:'fries',ing:'potato oil',nom:S('Patates kızartması|French fries|بطاطس مقلية|Картофель фри|Pommes frites|Frites|سیب‌زمینی سرخ‌کرده|Patatas fritas')},
+{cat:'sweet',prix:150,des:'marsh',ing:'sugar glucose gelatine',nom:S('Ateşte marshmallow|Fire-roasted marshmallows|مارشميلو مشوي على النار|Маршмеллоу на огне|Marshmallows vom Feuer|Marshmallows grillés au feu|مارشمالو روی آتش|Malvaviscos al fuego')},
+{cat:'sweet',prix:240,des:'cake',ing:'creamcheese egg cream sugar flour',nom:S('San Sebastian cheesecake|Basque cheesecake|تشيز كيك الباسك|Баскский чизкейк|Baskischer Käsekuchen|Cheesecake basque|چیزکیک باسکی|Tarta de queso vasca')},
+{cat:'sweet',prix:260,des:'kunefe',ing:'kadayif cheese butter syrup pistachio',nom:S('Künefe|Künefe with pistachio|كنافة بالفستق|Кюнефе с фисташками|Künefe mit Pistazien|Künefe à la pistache|کنافه با پسته|Künefe con pistacho')},
+{cat:'sweet',prix:230,des:'souffle',ing:'chocolate butter egg flour sugar',nom:S('Çikolatalı sufle|Chocolate soufflé|سوفليه الشوكولاتة|Шоколадное суфле|Schokoladensoufflé|Soufflé au chocolat|سوفله شکلاتی|Suflé de chocolate')}
 ];
-// ===== FIN DES MODIFICATIONS =====
-const L=['tr','en','ar','ru','de','fr','fa','es'];
+// Ingrédients : allergènes contenus, puis noms tr|en|ar|ru|de|fr|fa|es
+// Codes : g gluten, m lait, e œuf, n fruits à coque, p arachide, y soja, s sésame, d moutarde, f poisson, c crustacés, o mollusques, l céleri, u lupin, x sulfites
+const ING={
+coffee:['','kahve|coffee|قهوة|кофе|Kaffee|café|قهوه|café'],tea:['','çay|tea|شاي|чай|Tee|thé|چای|té'],
+sugar:['','şeker|sugar|سكر|сахар|Zucker|sucre|شکر|azúcar'],milk:['m','süt|milk|حليب|молоко|Milch|lait|شیر|leche'],
+cream:['m','krema|cream|كريمة|сливки|Sahne|crème|خامه|nata'],chocolate:['my','çikolata|chocolate|شوكولاتة|шоколад|Schokolade|chocolat|شکلات|chocolate'],
+salep:['','sahlep|salep|سحلب|салеп|Salep|salep|ثعلب|salep'],cinnamon:['','tarçın|cinnamon|قرفة|корица|Zimt|cannelle|دارچین|canela'],
+apple:['','yeşil elma|green apple|تفاح أخضر|зелёное яблоко|grüner Apfel|pomme verte|سیب سبز|manzana verde'],lemon:['','limon|lemon|ليمون|лимон|Zitrone|citron|لیمو|limón'],
+mint:['','nane|mint|نعناع|мята|Minze|menthe|نعنا|menta'],soda:['','soda|sparkling water|مياه غازية|газированная вода|Sprudelwasser|eau gazeuse|آب گازدار|agua con gas'],
+berries:['','kırmızı meyveler|red berries|توت أحمر|красные ягоды|rote Beeren|fruits rouges|میوه‌های قرمز|frutos rojos'],beef:['','dana eti|beef|لحم بقري|говядина|Rindfleisch|bœuf|گوشت گوساله|ternera'],
+bun:['gs','susamlı ekmek|sesame bun|خبز بالسمسم|булочка с кунжутом|Sesambrötchen|pain au sésame|نان کنجدی|pan de sésamo'],cheddar:['m','cheddar|cheddar|جبن شيدر|чеддер|Cheddar|cheddar|پنیر چدار|cheddar'],
+lettuce:['','marul|lettuce|خس|салат|Salat|salade|کاهو|lechuga'],tomato:['','domates|tomato|طماطم|помидор|Tomate|tomate|گوجه|tomate'],
+pickles:['','turşu|pickles|مخلل|маринованные огурцы|Gewürzgurke|cornichons|خیارشور|pepinillos'],sauce:['ed','burger sosu|burger sauce|صلصة البرجر|соус для бургера|Burgersauce|sauce burger|سس برگر|salsa de hamburguesa'],
+pasta:['g','makarna|pasta|معكرونة|паста|Nudeln|pâtes|پاستا|pasta'],chicken:['','tavuk|chicken|دجاج|курица|Hähnchen|poulet|مرغ|pollo'],
+mushroom:['','mantar|mushrooms|فطر|грибы|Pilze|champignons|قارچ|champiñones'],cheese:['m','peynir|cheese|جبن|сыр|Käse|fromage|پنیر|queso'],
+bread:['g','ekmek|bread|خبز|хлеб|Brot|pain|نان|pan'],sucuk:['','dana sucuk|beef sucuk sausage|سجق بقري|говяжий суджук|Rinder-Sucuk|saucisson sucuk de bœuf|سوجوک گوساله|embutido sucuk de ternera'],
+potato:['','patates|potato|بطاطس|картофель|Kartoffeln|pommes de terre|سیب‌زمینی|patata'],oil:['','ayçiçek yağı|sunflower oil|زيت دوار الشمس|подсолнечное масло|Sonnenblumenöl|huile de tournesol|روغن آفتابگردان|aceite de girasol'],
+glucose:['','glikoz şurubu|glucose syrup|شراب الجلوكوز|глюкозный сироп|Glukosesirup|sirop de glucose|شربت گلوکز|jarabe de glucosa'],gelatine:['','sığır jelatini|beef gelatine|جيلاتين بقري|говяжий желатин|Rindergelatine|gélatine de bœuf|ژلاتین گاوی|gelatina de vacuno'],
+creamcheese:['m','krem peynir|cream cheese|جبن كريمي|сливочный сыр|Frischkäse|fromage frais|پنیر خامه‌ای|queso crema'],egg:['e','yumurta|egg|بيض|яйцо|Ei|œuf|تخم‌مرغ|huevo'],
+flour:['g','buğday unu|wheat flour|دقيق القمح|пшеничная мука|Weizenmehl|farine de blé|آرد گندم|harina de trigo'],kadayif:['g','kadayıf|kadayif pastry|عجينة الكنافة|тесто кадаиф|Kadayif-Teig|cheveux d’ange (kadayif)|رشته کنافه|masa kadayif'],
+butter:['m','tereyağı|butter|زبدة|сливочное масло|Butter|beurre|کره|mantequilla'],syrup:['','şerbet|sugar syrup|قطر|сахарный сироп|Zuckersirup|sirop de sucre|شربت|almíbar'],
+pistachio:['n','Antep fıstığı|pistachio|فستق|фисташки|Pistazien|pistache|پسته|pistacho']};
+// ╚════════════════════ FIN DES MODIFICATIONS ═════════════╝
+
+const L=['tr','en','ar','ru','de','fr','fa','es'],LN=S('Türkçe|English|العربية|Русский|Deutsch|Français|فارسی|Español');
 const T={
 hero:S('Ateşin başında, sıcak bir mola.|A warm break by the fire.|استراحة دافئة بجانب النار.|Тёплая пауза у огня.|Eine warme Pause am Feuer.|Une pause au chaud, près du feu.|یک استراحت گرم کنار آتش.|Una pausa cálida junto al fuego.'),
-sub:S('Kahve, mocktail, yemek ve maç keyfi.|Coffee, mocktails, food and match nights.|قهوة وموكتيل وطعام وأمسيات المباريات.|Кофе, моктейли, еда и футбольные вечера.|Kaffee, Mocktails, Essen und Fußballabende.|Café, mocktails, cuisine et soirs de match.|قهوه، ماکتیل، غذا و شب‌های فوتبال.|Café, mocktails, comida y noches de partido.'),
+sub:S('Self İstanbul’da kahve, mocktail, yemek ve maç keyfi.|Coffee, mocktails, food and match nights at Self İstanbul.|قهوة وموكتيل وطعام وأمسيات المباريات في Self İstanbul.|Кофе, моктейли, еда и футбольные вечера в Self İstanbul.|Kaffee, Mocktails, Essen und Fußballabende im Self İstanbul.|Café, mocktails, cuisine et soirs de match à Self İstanbul.|قهوه، ماکتیل، غذا و شب‌های فوتبال در Self İstanbul.|Café, mocktails, comida y noches de partido en Self İstanbul.'),
 see:S('Menüyü gör|See the menu|عرض القائمة|Смотреть меню|Zur Karte|Voir le menu|مشاهده منو|Ver el menú'),
 book:S('Masa ayırt|Book a table|احجز طاولة|Забронировать|Reservieren|Réserver|رزرو میز|Reservar mesa'),
-match:S('Canlı maç yayını|Live matches|مباريات مباشرة|Прямые трансляции матчей|Live-Fußball|Matchs en direct|پخش زنده فوتبال|Partidos en directo'),
-games:S('Okey ve kutu oyunları|Okey and board games|أوكي وألعاب لوحية|Окей и настольные игры|Okey und Brettspiele|Okey et jeux de société|اوکی و بازی‌های رومیزی|Okey y juegos de mesa'),
-fire:S('Ateş başı keyfi|Fireside seating|جلسات حول النار|Места у огня|Plätze am Feuer|Autour du feu|نشستن کنار آتش|Junto al fuego'),
-mock:S('Mocktail çeşitleri|Mocktails|موكتيل|Моктейли|Mocktails|Mocktails|ماکتیل|Mocktails'),
+eve:S('Belizzi’de bir akşam|An evening at Belizzi|أمسية في Belizzi|Вечер в Belizzi|Ein Abend im Belizzi|Une soirée chez Belizzi|یک شب در Belizzi|Una noche en Belizzi'),
 menu:S('Menü|Menu|القائمة|Меню|Speisekarte|Menu|منو|Menú'),
 note:S('Basılı menü talep üzerine verilir.|Printed menu available on request.|القائمة المطبوعة متوفرة عند الطلب.|Печатное меню по запросу.|Gedruckte Karte auf Anfrage.|Menu imprimé sur demande.|منوی چاپی در صورت درخواست موجود است.|Menú impreso disponible a petición.'),
-date:S('Tarih|Date|التاريخ|Дата|Datum|Date|تاریخ|Fecha'),
-time:S('Saat|Time|الوقت|Время|Uhrzeit|Heure|ساعت|Hora'),
+filt:S('Alerjene göre filtrele|Filter by allergen|تصفية حسب مسببات الحساسية|Фильтр по аллергенам|Nach Allergenen filtern|Filtrer par allergène|فیلتر بر اساس مواد حساسیت‌زا|Filtrar por alérgeno'),
+warn:S('Seçtiğiniz alerjeni içeren ürünler gizlenir. Alerjiniz varsa siparişten önce personele söyleyin.|Items containing the allergens you pick are hidden. If you have an allergy, tell the staff before ordering.|تُخفى المنتجات التي تحتوي على ما تختاره. إذا كانت لديك حساسية فأخبر الموظفين قبل الطلب.|Блюда с выбранными аллергенами скрываются. Если у вас аллергия, сообщите персоналу до заказа.|Gerichte mit den gewählten Allergenen werden ausgeblendet. Bei Allergien bitte vor der Bestellung das Personal informieren.|Les produits contenant les allergènes choisis sont masqués. En cas d’allergie, prévenez le personnel avant de commander.|محصولات حاوی موارد انتخابی پنهان می‌شوند. اگر حساسیت دارید، پیش از سفارش به کارکنان بگویید.|Se ocultan los productos con los alérgenos elegidos. Si tiene alergia, avise al personal antes de pedir.'),
+none:S('Bu seçimle ürün kalmadı. Bir alerjenin seçimini kaldırın.|Nothing matches. Unselect an allergen to see more.|لا توجد منتجات مطابقة. ألغِ اختيار أحد مسببات الحساسية.|Ничего не найдено. Снимите выбор с одного из аллергенов.|Keine Treffer. Bitte ein Allergen abwählen.|Aucun produit ne correspond. Désélectionnez un allergène.|موردی یافت نشد. انتخاب یکی از مواد را بردارید.|No hay resultados. Quite un alérgeno de la selección.'),
+al:S('Alerjenler|Allergens|مسببات الحساسية|Аллергены|Allergene|Allergènes|مواد حساسیت‌زا|Alérgenos'),
+how:S('Mesajınız hazırlanır, siz WhatsApp’tan gönderirsiniz. Rezervasyon kafe onaylayınca kesinleşir.|We prepare the message, you send it on WhatsApp. Your table is booked once the café confirms.|نجهّز الرسالة وترسلها أنت عبر واتساب. يصبح الحجز مؤكداً بعد موافقة المقهى.|Мы подготовим сообщение, вы отправите его в WhatsApp. Бронь действует после подтверждения кафе.|Wir bereiten die Nachricht vor, Sie senden sie per WhatsApp. Der Tisch ist reserviert, sobald das Café bestätigt.|Le message se prépare tout seul, vous l’envoyez sur WhatsApp. La table est réservée dès que le café confirme.|پیام آماده می‌شود و شما آن را در واتساپ می‌فرستید. رزرو پس از تأیید کافه قطعی است.|Preparamos el mensaje y usted lo envía por WhatsApp. La mesa queda reservada cuando el café confirma.'),
+date:S('Tarih|Date|التاريخ|Дата|Datum|Date|تاریخ|Fecha'),time:S('Saat|Time|الوقت|Время|Uhrzeit|Heure|ساعت|Hora'),
 ppl:S('Kişi sayısı|Guests|عدد الأشخاص|Гости|Personen|Personnes|تعداد نفرات|Personas'),
-wa:S('WhatsApp ile ayırt|Book on WhatsApp|احجز عبر واتساب|Забронировать в WhatsApp|Per WhatsApp reservieren|Réserver sur WhatsApp|رزرو در واتساپ|Reservar por WhatsApp'),
-err:S('Tarih ve saat seçin.|Choose a date and time.|اختر التاريخ والوقت.|Выберите дату и время.|Datum und Uhrzeit wählen.|Choisissez une date et une heure.|تاریخ و ساعت را انتخاب کنید.|Elija fecha y hora.'),
+seat:S('Nerede oturmak istersiniz?|Where would you like to sit?|أين تفضل الجلوس؟|Где вы хотите сидеть?|Wo möchten Sie sitzen?|Où souhaitez-vous vous asseoir ?|کجا می‌خواهید بنشینید؟|¿Dónde prefiere sentarse?'),
+name:S('Adınız|Your name|اسمك|Ваше имя|Ihr Name|Votre nom|نام شما|Su nombre'),
+prev:S('Kafeye gidecek mesaj|Message the café will receive (in Turkish)|الرسالة التي ستصل إلى المقهى (بالتركية)|Сообщение для кафе (на турецком)|Nachricht an das Café (auf Türkisch)|Message que le café recevra (en turc)|پیامی که کافه دریافت می‌کند (به ترکی)|Mensaje que recibirá el café (en turco)'),
+wa:S('WhatsApp’ta gönder|Send on WhatsApp|إرسال عبر واتساب|Отправить в WhatsApp|Per WhatsApp senden|Envoyer sur WhatsApp|ارسال در واتساپ|Enviar por WhatsApp'),
+past:S('Bu tarih geçti. Bugün veya sonrası için seçin.|That date has passed. Choose today or later.|هذا التاريخ مضى. اختر اليوم أو بعده.|Эта дата прошла. Выберите сегодня или позже.|Dieses Datum ist vorbei. Bitte heute oder später wählen.|Cette date est passée. Choisissez aujourd’hui ou plus tard.|این تاریخ گذشته است. امروز یا بعد از آن را انتخاب کنید.|Esa fecha ya pasó. Elija hoy o más adelante.'),
+full:S('Bu gün için uygun saat yok. Başka bir gün seçin.|No times left that day. Choose another day.|لا توجد أوقات متاحة في هذا اليوم. اختر يوماً آخر.|На этот день нет времени. Выберите другой день.|An diesem Tag ist keine Uhrzeit frei. Bitte anderen Tag wählen.|Plus d’horaire disponible ce jour-là. Choisissez un autre jour.|برای این روز ساعتی نمانده است. روز دیگری انتخاب کنید.|No quedan horas ese día. Elija otro día.'),
+visit:S('Bize gelin|Visit us|زورونا|Как нас найти|So finden Sie uns|Nous trouver|به ما سر بزنید|Visítenos'),
+hours:S('Çalışma saatleri|Opening hours|ساعات العمل|Часы работы|Öffnungszeiten|Horaires|ساعات کاری|Horario'),
 addr:S('Adres|Address|العنوان|Адрес|Adresse|Adresse|آدرس|Dirección'),
-map:S('Harita|Map|الخريطة|Карта|Karte|Carte|نقشه|Mapa'),
-al:S('Alerjenler|Allergens|مسببات الحساسية|Аллергены|Allergene|Allergènes|مواد حساسیت‌زا|Alérgenos')};
-const C={all:['',S('Tümü|All|الكل|Все|Alle|Tout|همه|Todo')],
-hot:['coffee',S('Sıcak içecekler|Hot drinks|المشروبات الساخنة|Горячие напитки|Heiße Getränke|Boissons chaudes|نوشیدنی‌های گرم|Bebidas calientes')],
-mock:['glass-full',T.mock],
-food:['tools-kitchen-2',S('Yemekler|Food|الطعام|Еда|Essen|Plats|غذا|Comida')],
-sweet:['cake',S('Tatlılar|Desserts|الحلويات|Десерты|Desserts|Desserts|دسرها|Postres')]};
-const A={m:S('süt|milk|حليب|молоко|Milch|lait|شیر|leche'),e:S('yumurta|egg|بيض|яйца|Ei|œuf|تخم‌مرغ|huevo'),g:S('gluten|gluten|غلوتين|глютен|Gluten|gluten|گلوتن|gluten')};
-let i=1,cur='all';
-function el(t,c,x){const n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n}
-S('Türkçe|English|العربية|Русский|Deutsch|Français|فارسی|Español').forEach((n,k)=>$('lang').add(new Option(n,k)));
-for(let n=1;n<=12;n++)$('nb').add(new Option(n,n));
-$('nb').value=4;$('demo').hidden=!MAQUETTE;$('adr').textContent=ADRESSE;
-Object.keys(C).forEach(k=>{const b=el('button');b.dataset.c=k;b.onclick=()=>{cur=k;draw()};$('cats').append(b)});
-function draw(){
-document.documentElement.lang=L[i];$('page').dir=['ar','fa'].includes(L[i])?'rtl':'ltr';
+dir:S('Yol tarifi|Directions|الاتجاهات|Маршрут|Route|Itinéraire|مسیریابی|Cómo llegar'),
+call:S('Ara|Call|اتصال|Позвонить|Anrufen|Appeler|تماس|Llamar'),
+open:S('Şu an açık, kapanış {t}|Open now, closes at {t}|مفتوح الآن، يغلق {t}|Сейчас открыто, до {t}|Jetzt geöffnet, schließt um {t}|Ouvert, ferme à {t}|اکنون باز است، تا {t}|Abierto, cierra a las {t}'),
+shut:S('Şu an kapalı, açılış {t}|Closed now, opens at {t}|مغلق الآن، يفتح {t}|Сейчас закрыто, откроется в {t}|Jetzt geschlossen, öffnet um {t}|Fermé, ouvre à {t}|اکنون بسته است، باز می‌شود {t}|Cerrado, abre a las {t}'),
+off:S('Kapalı|Closed|مغلق|Закрыто|Geschlossen|Fermé|بسته|Cerrado')};
+const C={all:S('Tümü|All|الكل|Все|Alle|Tout|همه|Todo'),hot:S('Sıcak içecekler|Hot drinks|المشروبات الساخنة|Горячие напитки|Heiße Getränke|Boissons chaudes|نوشیدنی‌های گرم|Bebidas calientes'),
+cold:S('Mocktail ve soğuklar|Mocktails and cold drinks|موكتيل ومشروبات باردة|Моктейли и холодные напитки|Mocktails und Kaltes|Mocktails et boissons fraîches|ماکتیل و نوشیدنی‌های سرد|Mocktails y bebidas frías'),
+food:S('Yemekler|Food|الطعام|Еда|Essen|Plats|غذا|Comida'),sweet:S('Tatlılar|Desserts|الحلويات|Десерты|Desserts|Desserts|دسرها|Postres')};
+const A={g:'gluten|gluten|غلوتين|глютен|Gluten|gluten|گلوتن|gluten',m:'süt|milk|حليب|молоко|Milch|lait|شیر|leche',e:'yumurta|egg|بيض|яйца|Ei|œuf|تخم‌مرغ|huevo',n:'sert kabuklu yemiş|nuts|مكسرات|орехи|Schalenfrüchte|fruits à coque|آجیل|frutos de cáscara',p:'yer fıstığı|peanut|فول سوداني|арахис|Erdnuss|arachide|بادام‌زمینی|cacahuete',y:'soya|soy|صويا|соя|Soja|soja|سویا|soja',s:'susam|sesame|سمسم|кунжут|Sesam|sésame|کنجد|sésamo',d:'hardal|mustard|خردل|горчица|Senf|moutarde|خردل|mostaza',f:'balık|fish|سمك|рыба|Fisch|poisson|ماهی|pescado',c:'kabuklu deniz ürünleri|crustaceans|قشريات|ракообразные|Krebstiere|crustacés|سخت‌پوستان|crustáceos',o:'yumuşakçalar|molluscs|رخويات|моллюски|Weichtiere|mollusques|نرم‌تنان|moluscos',l:'kereviz|celery|كرفس|сельдерей|Sellerie|céleri|کرفس|apio',u:'acı bakla|lupin|ترمس|люпин|Lupinen|lupin|لوپین|altramuces',x:'sülfit|sulphites|كبريتيت|сульфиты|Sulfite|sulfites|سولفیت|sulfitos'};
+const SEATS=[S('Fark etmez|No preference|لا فرق|Не важно|Egal|Peu importe|فرقی ندارد|Me da igual'),S('Ateş başı|By the fire|بجانب النار|У огня|Am Feuer|Près du feu|کنار آتش|Junto al fuego'),S('Maç ekranı yakını|Near the match screen|قرب شاشة المباراة|У экрана с матчем|Nah am Bildschirm|Près de l’écran du match|نزدیک صفحه مسابقه|Cerca de la pantalla'),S('Sakin köşe|A quiet corner|زاوية هادئة|Тихий уголок|Ruhige Ecke|Un coin calme|گوشه آرام|Un rincón tranquilo')];
+const AMB=[['feu',S('Ateş başı keyfi|Fireside seating|جلسات حول النار|Места у огня|Plätze am Feuer|Autour du feu|نشستن کنار آتش|Junto al fuego'),S('Marshmallow’unu ateşte kendin kızart.|Roast your own marshmallows.|اشوِ المارشميلو بنفسك.|Поджарьте маршмеллоу сами.|Marshmallows selbst rösten.|Grillez vos marshmallows vous-même.|مارشمالو را خودتان کباب کنید.|Tueste sus propios malvaviscos.')],
+['match',S('Canlı maç yayını|Live matches|مباريات مباشرة|Прямые трансляции матчей|Live-Fußball|Matchs en direct|پخش زنده فوتبال|Partidos en directo'),S('Büyük maçlarda masanı önceden ayırt.|Book ahead for the big games.|احجز مسبقاً للمباريات الكبرى.|На большие матчи бронируйте заранее.|Bei großen Spielen vorab reservieren.|Réservez avant les grands matchs.|برای بازی‌های بزرگ از قبل رزرو کنید.|Reserve antes de los grandes partidos.')],
+['jeux',S('Okey ve kutu oyunları|Okey and board games|أوكي وألعاب لوحية|Окей и настольные игры|Okey und Brettspiele|Okey et jeux de société|اوکی و بازی‌های رومیزی|Okey y juegos de mesa'),S('Istakanı al, dördüncüyü bul.|Grab a rack, find a fourth player.|خذ لوحك وابحث عن اللاعب الرابع.|Берите подставку и ищите четвёртого.|Brett nehmen, vierten Spieler finden.|Prenez un chevalet, trouvez le quatrième.|تخته را بردارید و نفر چهارم را پیدا کنید.|Tome un atril y busque al cuarto jugador.')],
+['mocktail',S('Mocktail çeşitleri|Mocktails|موكتيل|Моктейли|Mocktails|Mocktails|ماکتیل|Mocktails'),S('Taze meyve, nane ve bol buz.|Fresh fruit, mint and plenty of ice.|فواكه طازجة ونعناع والكثير من الثلج.|Свежие фрукты, мята и много льда.|Frisches Obst, Minze und viel Eis.|Fruits frais, menthe et beaucoup de glace.|میوه تازه، نعنا و یخ فراوان.|Fruta fresca, menta y mucho hielo.')]];
+
+/* ---------- Dessins ---------- */
+const sv=(w,h,s)=>`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${s}</svg>`;
+const sau='<ellipse cx="40" cy="64" rx="27" ry="5" fill="#1c110b"/>';
+const mug=(top,x='')=>sv(80,80,sau+`<path d="M55 36a9 9 0 0 1 0 18" fill="none" stroke="#e6d6c1" stroke-width="4.5"/><path d="M21 30h36v20a13 13 0 0 1-13 13H34a13 13 0 0 1-13-13z" fill="#fff4e2"/><path d="M21 30h9v32a13 13 0 0 1-9-12z" fill="#e9d8c2"/><ellipse cx="39" cy="30" rx="18" ry="5" fill="${top}"/>${x}`);
+const tall=(a,b,x)=>sv(80,80,sau+`<path d="M47 8l-6 46" stroke="#f8ecdc" stroke-width="3"/><path d="M25 24h30l-4 40H29z" fill="${b}"/><path d="M25.600 30h28.800l-2 18H27.500z" fill="${a}"/><g fill="#fff" opacity=".35"><rect x="30" y="32" width="8" height="8" rx="2" transform="rotate(14 34 36)"/><rect x="42" y="37" width="8" height="8" rx="2" transform="rotate(-18 46 41)"/></g><path d="M23 18h34l-5 47H28z" fill="none" stroke="#f8ecdc" stroke-opacity=".5" stroke-width="2"/>${x}`);
+const leaf='<path d="M30 20c-9-1-11-8-8-12 7 0 10 5 8 12zM32 20c-1-8 4-12 9-11 2 6-2 11-9 11z" fill="#7da35a"/>';
+const D={
+turk:sv(80,80,'<ellipse cx="40" cy="62" rx="30" ry="6" fill="#e6d6c1"/><ellipse cx="40" cy="61" rx="17" ry="3" fill="#b9a48c"/><path d="M53 38a7 7 0 0 1 0 13" fill="none" stroke="#e0602a" stroke-width="4"/><path d="M25 34h30c0 14-4 25-15 25S25 48 25 34z" fill="#fff4e2"/><path d="M25.500 41h29l-1.500 6h-26z" fill="#e0602a"/><ellipse cx="40" cy="34" rx="15" ry="4.500" fill="#4a2513"/><ellipse cx="37" cy="33.500" rx="6" ry="1.500" fill="#8a5630"/>'),
+tea:sv(80,80,'<ellipse cx="40" cy="65" rx="24" ry="5" fill="#e6d6c1"/><path d="M28 27c1 9 5 12 3 20-2 7 1 16 9 16s11-9 9-16c-2-8 2-11 3-20z" fill="#b8391a"/><path d="M28 27c1 9 5 12 3 20-1 4-1 8 1 11 2-8 3-20 2-31z" fill="#e26a35"/><path d="M26 17c1 14 6 20 4 30-2 8 2 17 10 17s12-9 10-17c-2-10 3-16 4-30" fill="none" stroke="#f8ecdc" stroke-opacity=".7" stroke-width="2"/><ellipse cx="40" cy="27" rx="12" ry="2.500" fill="#d3512a"/>'),
+latte:mug('#b98254','<path d="M39 33c-6-2-7-4-4-5 2-.6 4 .8 4 .8s2-1.400 4-.8c3 1 2 3-4 5z" fill="#fff4e2"/>'),
+choc:mug('#5b2c17','<path d="M24 29c0-6 6-6 7-9 2-5 9-7 11-2 5 0 6 4 6 6 5 0 6 3 6 5 0 5-30 5-30 0z" fill="#fff8ec"/><path d="M30 25l3 3M40 19l-2 4M46 26l3 2" stroke="#5b2c17" stroke-width="2" stroke-linecap="round"/>'),
+salep:mug('#f3e3c8','<g fill="#a35a2a"><circle cx="33" cy="30" r="1.300"/><circle cx="38" cy="28.500" r="1.300"/><circle cx="43" cy="31" r="1.300"/><circle cx="47" cy="29" r="1.300"/><circle cx="37" cy="32" r="1.200"/></g><path d="M47 14L38 31" stroke="#8b4a22" stroke-width="5" stroke-linecap="round"/>'),
+gapple:tall('#a9c94f','#7da33a',leaf+'<path d="M50 12a9 9 0 1 1 8 14z" fill="#cfe07a" stroke="#7da33a" stroke-width="2"/>'),
+berry:tall('#d8443f','#9c2430',leaf+'<g fill="#e8564e"><circle cx="54" cy="15" r="5.500"/><circle cx="60" cy="22" r="4.500"/></g>'),
+lemon:tall('#f7d767','#eebc3e',leaf+'<circle cx="55" cy="19" r="9" fill="#ffe89a" stroke="#eebc3e" stroke-width="2.500"/><path d="M55 12v14M48 19h14" stroke="#eebc3e" stroke-width="1.500"/>'),
+iced:tall('#c08a5b','#f0dfc6',''),
+burger:sv(80,80,'<path d="M16 34c0-13 11-19 24-19s24 6 24 19z" fill="#d98a3d"/><g fill="#ffe3b0"><ellipse cx="31" cy="24" rx="2" ry="1.200"/><ellipse cx="41" cy="20" rx="2" ry="1.200"/><ellipse cx="50" cy="25" rx="2" ry="1.200"/><ellipse cx="40" cy="28" rx="2" ry="1.200"/></g><path d="M13 36q4.500 6 9 0t9 0 9 0 9 0 9 0 9 0v4H13z" fill="#8fb04f"/><rect x="16" y="40" width="48" height="4" fill="#d8443f"/><path d="M15 44h50l-9 4-5 6-6-6H15z" fill="#ffc34d"/><rect x="15" y="48" width="50" height="8" rx="4" fill="#5a2c18"/><path d="M45 44h13l-7 9z" fill="#ffc34d"/><path d="M16 57h48v3a8 8 0 0 1-8 8H24a8 8 0 0 1-8-8z" fill="#c97a31"/>'),
+pasta:sv(80,80,'<path d="M10 40h60c0 15-11 26-30 26S10 55 10 40z" fill="#fff4e2"/><path d="M10 40h60c0 3-.500 6-1.500 8.500h-57C10.500 46 10 43 10 40z" fill="#e9d8c2"/><g fill="none" stroke="#f2c766" stroke-width="4" stroke-linecap="round"><path d="M18 38c4-12 15-14 21-7s14 4 13-4"/><path d="M26 39c0-8 9-15 18-10s17 1 16 9"/><path d="M20 34c10 7 20-6 28 4"/></g><g fill="#fff0d8"><rect x="30" y="24" width="12" height="7" rx="3" transform="rotate(-16 36 27)"/><rect x="46" y="31" width="11" height="7" rx="3" transform="rotate(20 51 34)"/></g><path d="M38 21c-1-6 4-8 7-7 0 4-2 7-7 7z" fill="#7da35a"/>'),
+tost:sv(80,80,'<g transform="rotate(-7 40 42)"><rect x="13" y="45" width="54" height="14" rx="5" fill="#c97a31"/><path d="M13 45h54l-5 6-6 7-6-8H13z" fill="#ffc34d"/><rect x="15" y="39" width="50" height="6" rx="3" fill="#a5341f"/><rect x="13" y="25" width="54" height="15" rx="5" fill="#dd9446"/><path d="M22 26v13M31 26v13M40 26v13M49 26v13M58 26v13" stroke="#8a4b1d" stroke-width="3"/></g>'),
+fries:sv(80,80,'<g fill="#f7c95c" stroke="#d99a35" stroke-width="1"><rect x="25" y="17" width="6" height="34" transform="rotate(-9 28 34)"/><rect x="33" y="11" width="6" height="38" transform="rotate(-3 36 30)"/><rect x="41" y="14" width="6" height="36" transform="rotate(4 44 32)"/><rect x="49" y="19" width="6" height="32" transform="rotate(11 52 35)"/><rect x="37" y="20" width="6" height="30"/></g><path d="M20 36c12 7 28 7 40 0l-5 31H25z" fill="#e0602a"/><path d="M20 36c12 7 28 7 40 0l-1 7c-11 6-27 6-38 0z" fill="#f0834a"/>'),
+marsh:sv(80,80,'<path d="M8 70L66 14" stroke="#a9794c" stroke-width="3" stroke-linecap="round"/><g transform="rotate(-44 40 40)"><rect x="17" y="30" width="19" height="21" rx="6" fill="#fff4e2"/><path d="M17 43h19v2a6 6 0 0 1-6 6h-7a6 6 0 0 1-6-6z" fill="#c98548"/><rect x="42" y="30" width="19" height="21" rx="6" fill="#fff4e2"/><path d="M42 45h19a6 6 0 0 1-6 6h-7a6 6 0 0 1-6-6z" fill="#dba468"/></g><path d="M58 74c-8-4-7-12-1-19 1 5 4 5 5 1 6 6 6 15-4 18z" fill="#f0a24a"/>'),
+cake:sv(80,80,'<ellipse cx="40" cy="64" rx="31" ry="6" fill="#e6d6c1"/><path d="M12 40l50-12 6 10v20L14 60z" fill="#ffe6a8"/><path d="M12 40l50-12 6 10L14 47z" fill="#6a3214"/><path d="M14 47l54-9v5l-54 9z" fill="#c9853c"/>'),
+kunefe:sv(80,80,'<ellipse cx="40" cy="52" rx="33" ry="14" fill="#b9bfc0"/><ellipse cx="40" cy="48" rx="29" ry="12" fill="#c4601c"/><ellipse cx="40" cy="45" rx="29" ry="12" fill="#ea9338"/><g fill="none" stroke="#c4601c" stroke-width="1.500"><path d="M16 43q8-5 16 0t16 0 16 0M19 49q8-5 16 0t16 0 12 0M22 38q8-4 14 0t14 0 10 1"/></g><ellipse cx="40" cy="43" rx="11" ry="4.500" fill="#86a545"/><path d="M33 42l3 2M40 40l2 3M46 43l-3 2" stroke="#56752c" stroke-width="2"/>'),
+souffle:sv(80,80,'<ellipse cx="40" cy="65" rx="26" ry="5" fill="#1c110b"/><path d="M19 38h42l-4 26H23z" fill="#fff4e2"/><path d="M26 40v23M33 40v23M40 40v23M47 40v23M54 40v23" stroke="#e0cfb8" stroke-width="2"/><path d="M18 38c-2-12 9-17 22-17s24 5 22 17z" fill="#6b3218"/><path d="M34 25c-2 6 3 7 1 13h13c2-6-3-8 0-13z" fill="#35160a"/><g fill="#fff4e2"><circle cx="27" cy="28" r="1.200"/><circle cx="54" cy="29" r="1.200"/><circle cx="50" cy="25" r="1"/><circle cx="30" cy="33" r="1"/></g>')};
+const G={
+feu:sv(320,240,'<defs><radialGradient id="g1"><stop stop-color="#c55a1c"/><stop offset="1" stop-color="#c55a1c" stop-opacity="0"/></radialGradient></defs><rect width="320" height="240" fill="#1a0f09"/><circle cx="160" cy="150" r="170" fill="url(#g1)"/><path d="M98 200c-12-44 18-56 22-92 16 16 14 34 20 40 2-34 14-58 34-84 0 34 24 48 24 78 8-6 10-16 9-26 22 24 26 54 12 84z" fill="#e0602a"/><path d="M122 200c-6-26 14-36 18-58 10 12 8 22 14 26 4-22 10-32 20-46 2 22 18 32 16 50 6-4 8-10 7-16 12 16 12 30 6 44z" fill="#f0a24a"/><path d="M146 200c-4-14 8-20 12-36 12 14 24 22 18 36z" fill="#ffe08c"/><rect x="50" y="198" width="220" height="42" rx="6" fill="#0f0805"/><rect x="50" y="198" width="220" height="4" fill="#b2561f"/><g stroke="#b08252" stroke-width="5" stroke-linecap="round"><path d="M0 96L118 128M320 78L214 122"/></g><g><rect x="92" y="108" width="30" height="27" rx="8" fill="#fff0d8" transform="rotate(15 107 121)"/><rect x="208" y="102" width="30" height="27" rx="8" fill="#fff0d8" transform="rotate(-22 223 115)"/><path d="M92 126h30v2a8 8 0 0 1-8 7h-14a8 8 0 0 1-8-7z" fill="#c98548" transform="rotate(15 107 121)"/><path d="M208 120h30v2a8 8 0 0 1-8 7h-14a8 8 0 0 1-8-7z" fill="#c98548" transform="rotate(-22 223 115)"/></g>'),
+match:sv(320,240,'<rect width="320" height="240" fill="#1f130c"/><path d="M52 30h216l52 210H0z" fill="#3a2718" opacity=".6"/><rect x="44" y="24" width="232" height="132" rx="6" fill="#0b0604"/><rect x="52" y="32" width="216" height="116" fill="#5d7f3c"/><g fill="#6b8f46"><path d="M52 32h36v116H52zM124 32h36v116h-36zM196 32h36v116h-36z"/></g><g fill="none" stroke="#f3f0dc" stroke-width="2.500"><path d="M160 32v116"/><circle cx="160" cy="90" r="21"/><path d="M52 60h30v60H52M268 60h-30v60h30"/></g><g fill="#ffc34d"><circle cx="112" cy="74" r="4.500"/><circle cx="138" cy="112" r="4.500"/><circle cx="96" cy="106" r="4.500"/></g><g fill="#f8ecdc"><circle cx="190" cy="68" r="4.500"/><circle cx="214" cy="104" r="4.500"/><circle cx="178" cy="124" r="4.500"/></g><circle cx="150" cy="80" r="3" fill="#fff"/><g fill="#120a06"><circle cx="74" cy="184" r="21"/><path d="M34 240c0-26 16-36 40-36s40 10 40 36z"/><circle cx="160" cy="194" r="21"/><path d="M120 240c0-20 16-28 40-28s40 8 40 28z"/><circle cx="248" cy="180" r="21"/><path d="M208 240c0-28 16-40 40-40s40 12 40 40z"/><path d="M212 214l-24-46 9-5 27 40z"/></g><g fill="none" stroke="#e0803a" stroke-width="2.500"><path d="M55 176a21 21 0 0 1 38 0M141 186a21 21 0 0 1 38 0M229 172a21 21 0 0 1 38 0"/></g>'),
+jeux:(()=>{const t=(x,y,n,c)=>`<g transform="translate(${x} ${y})"><rect width="38" height="56" rx="6" fill="#d9c4a4" y="3"/><rect width="38" height="55" rx="6" fill="#fff4e2"/><text x="19" y="29" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="700" fill="${c}">${n}</text><circle cx="19" cy="42" r="4.500" fill="none" stroke="${c}" stroke-width="2.500"/></g>`,r='#c7321f',b='#20548c',k='#2a1405',y='#c98411';return sv(320,240,'<rect width="320" height="240" fill="#2c4a38"/><circle cx="250" cy="30" r="150" fill="#3b5f48" opacity=".55"/><g transform="rotate(-6 160 120)"><rect x="10" y="78" width="304" height="26" rx="5" fill="#6d3a1b"/>'+t(26,26,3,r)+t(68,26,4,r)+t(110,26,5,r)+t(186,26,11,b)+t(228,26,11,k)+t(270,26,11,y)+'<rect x="0" y="164" width="324" height="34" rx="6" fill="#8a4b24"/><rect x="0" y="164" width="324" height="6" rx="3" fill="#b06a37"/>'+t(18,110,7,b)+t(60,110,8,b)+t(102,110,9,b)+t(144,110,10,b)+t(220,110,1,y)+t(262,110,13,k)+'</g>')})(),
+mocktail:sv(320,240,'<defs><radialGradient id="g2"><stop stop-color="#8b4318"/><stop offset="1" stop-color="#8b4318" stop-opacity="0"/></radialGradient></defs><rect width="320" height="240" fill="#1f130c"/><circle cx="160" cy="110" r="170" fill="url(#g2)"/><rect y="196" width="320" height="44" fill="#120a06"/>'+[[36,'#a9c94f','#7da33a'],[124,'#f0a24a','#d8542c'],[212,'#d8443f','#9c2430']].map(([x,a,b],n)=>`<g transform="translate(${x} ${n==1?28:46})"><path d="M52 -14L40 120" stroke="#f8ecdc" stroke-width="5"/><path d="M4 42h64l-6 ${n==1?128:110}H10z" fill="${b}"/><path d="M4.500 50h63l-3 52H7.500z" fill="${a}"/><g fill="#fff" opacity=".32"><rect x="14" y="50" width="18" height="18" rx="4" transform="rotate(12 23 59)"/><rect x="40" y="60" width="18" height="18" rx="4" transform="rotate(-20 49 69)"/><rect x="18" y="80" width="17" height="17" rx="4" transform="rotate(-9 26 88)"/></g><path d="M0 24h72l-8 ${n==1?146:128}H8z" fill="none" stroke="#f8ecdc" stroke-opacity=".55" stroke-width="3"/></g>`).join('')+'<g transform="translate(192 52)"><circle r="21" fill="#ffd98a" stroke="#f0a24a" stroke-width="5"/><path d="M0-16V16M-14-8L14 8M-14 8L14-8" stroke="#f0a24a" stroke-width="2.500"/></g><path d="M56 70c-20-2-24-18-18-28 16 2 22 14 18 28zM60 70c-2-18 10-28 22-25 3 14-6 25-22 25z" fill="#7da35a"/><g fill="#e8564e"><circle cx="276" cy="62" r="10"/><circle cx="288" cy="76" r="9"/></g>')};
+
+/* ---------- Affichage ---------- */
+let i=1,cur='all',seat=0,guests=4;const hide=new Set();
+const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+const img=(f,alt)=>{const n=el('img');n.src=f;n.alt=alt;n.loading='lazy';return n};
+const algs=p=>[...new Set(p.ing.split(' ').flatMap(k=>[...ING[k][0]]))];
+const MAP='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent('Belizzi Coffee '+ADRESSE);
+const maintenant=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{jour:p.year+'-'+p.month+'-'+p.day,min:+p.hour*60+ +p.minute}};
+const mn=h=>{const[a,b]=h.split(':');return+a*60+ +b};
+const dow=d=>new Date(d+'T12:00Z').getUTCDay();
+const plus=(d,n)=>{const x=new Date(d+'T12:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+function etat(){const n=maintenant(),w=dow(n.jour),h=HORAIRES[w],v=HORAIRES[(w+6)%7];let ok='',t='';
+if(v&&mn(v[1])<=mn(v[0])&&n.min<mn(v[1]))ok=v[1];
+else if(h&&n.min>=mn(h[0])&&(mn(h[1])<=mn(h[0])||n.min<mn(h[1])))ok=h[1];
+else if(h&&n.min<mn(h[0]))t=h[0];else for(let k=1;k<8&&!t;k++){const q=HORAIRES[(w+k)%7];if(q)t=q[0]}
+$('etat').className=ok?'on':'';$('etat').lastChild.textContent=(ok?T.open:T.shut)[i].replace('{t}',ok||t)}
+function menu(){const box=$('list');box.replaceChildren();let nb=0;
+Object.keys(C).slice(1).filter(c=>cur=='all'||c==cur).forEach(c=>{
+const ps=PLATS.filter(p=>p.cat==c&&!algs(p).some(a=>hide.has(a)));if(!ps.length)return;
+if(cur=='all')box.append(el('h3','cat',C[c][i]));
+ps.forEach(p=>{nb++;const r=el('article','it'),th=el('div','th'),d=el('div'),h=el('h4','',p.nom[i]);
+if(p.photo)th.append(img(p.photo,''));else th.innerHTML=D[p.des];
+const inf=[p.g,p.kcal&&p.kcal+' kcal'].filter(Boolean).join(', ');if(inf){h.append(' ');const s=el('span','',inf);s.dir='ltr';h.append(s)}
+const sep=['ar','fa'].includes(L[i])?'، ':', ';
+d.append(h,el('p','',p.ing.split(' ').map(k=>S(ING[k][1])[i]).join(sep)));
+const a=algs(p);if(a.length)d.append(el('p','a',T.al[i]+': '+a.map(k=>S(A[k])[i]).join(sep)));
+const pr=el('div','pr',p.prix+' TL');pr.dir='ltr';r.append(th,d,pr);box.append(r)})});
+if(!nb){const v=el('p','',T.none[i]);v.id='vide';box.append(v)}}
+function heures(garde){const d=$('dt').value,n=maintenant(),s=$('tm'),old=garde||s.value||'20:00';s.replaceChildren();$('err').textContent='';
+if(!d||d<n.jour){$('err').textContent=T.past[i];return apercu()}
+const h=HORAIRES[dow(d)];if(h){let a=Math.ceil(mn(h[0])/30)*30,z=mn(h[1])<=mn(h[0])?1410:mn(h[1])-60;
+for(;a<=z;a+=30)if(d>n.jour||a>=n.min+30){const t=String(a/60|0).padStart(2,'0')+':'+String(a%60).padStart(2,'0');s.add(new Option(t,t))}}
+if(!s.options.length)$('err').textContent=T.full[i];else if([...s.options].some(o=>o.value==old))s.value=old;
+apercu()}
+function texte(){const d=$('dt').value,j=new Intl.DateTimeFormat('tr',{weekday:'long',timeZone:'UTC'}).format(new Date(d+'T12:00Z')),nm=$('nm').value.trim();
+return['Merhaba, Belizzi’de masa ayırtmak istiyorum.','','Tarih: '+d.split('-').reverse().join('.')+' '+j,'Saat: '+$('tm').value,'Kişi sayısı: '+guests,seat?'Yer: '+SEATS[seat][0]:'',nm?'Ad: '+nm:'',i?'Müşteri dili: '+['','İngilizce','Arapça','Rusça','Almanca','Fransızca','Farsça','İspanyolca'][i]:''].filter((x,k)=>x||k==1).join('\n')}
+function apercu(){const ok=$('dt').value&&$('tm').value;$('bub').textContent=ok?texte():'…';$('nb').textContent=guests}
+function draw(){const rtl=['ar','fa'].includes(L[i]);document.documentElement.lang=L[i];document.documentElement.dir=rtl?'rtl':'ltr';
 document.querySelectorAll('[data-t]').forEach(n=>n.textContent=T[n.dataset.t][i]);
-$('cats').querySelectorAll('button').forEach(b=>{b.textContent=C[b.dataset.c][1][i];b.setAttribute('aria-pressed',b.dataset.c===cur)});
-$('list').replaceChildren();$('err').textContent='';
-I.filter(x=>cur==='all'||x[0]===cur).forEach(x=>{
-const r=el('div','it'),ic=el('div','ic'),d=el('div'),p=el('bdi','',x[1]+' TL');p.dir='ltr';
-ic.append(el('i','ti ti-'+C[x[0]][0]));d.append(el('strong','',x[3][i]));
-if(x[2])d.append(el('small','',T.al[i]+': '+[...x[2]].map(a=>A[a][i]).join(', ')));
-r.append(ic,d,p);$('list').append(r)});
-}
-$('goM').onclick=()=>$('menu').scrollIntoView();
-$('goR').onclick=()=>$('res').scrollIntoView();
-$('send').onclick=()=>{
-const d=$('dt').value,t=$('tm').value;$('msg').textContent='';
-if(!d||!t){$('err').textContent=T.err[i];return}
-$('err').textContent='';
-const m='Merhaba, '+d.split('-').reverse().join('.')+' tarihinde saat '+t+' için '+$('nb').value+' kişilik masa ayırtmak istiyorum.';
-if(WHATSAPP)location.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(m);else $('msg').textContent=m;
-};
-$('map').onclick=()=>window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('Belizzi Coffee '+ADRESSE));
-$('ig').onclick=()=>window.open('https://www.instagram.com/'+INSTAGRAM);
+$('strip').replaceChildren(...AMB.map(([k,a,b])=>{const f=el('figure'),p=el('div','pic'),c=el('figcaption');if(PHOTOS[k])p.append(img(PHOTOS[k],a[i]));else p.innerHTML=G[k];c.append(el('strong','',a[i]),b[i]);f.append(p,c);return f}));
+$('cats').replaceChildren(...Object.keys(C).map(k=>{const b=el('button','chip',C[k][i]);b.setAttribute('aria-pressed',k==cur);b.onclick=()=>{cur=k;[...$('cats').children].forEach(x=>x.setAttribute('aria-pressed',x==b));b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});menu();const y=document.querySelector('#menu .bar');if(y.getBoundingClientRect().top<=0)$('list').scrollIntoView({block:'start'}),scrollBy(0,-76)};return b}));
+$('al').replaceChildren(...Object.keys(A).filter(k=>PLATS.some(p=>algs(p).includes(k))).map(k=>{const b=el('button','chip',S(A[k])[i]);b.setAttribute('aria-pressed',hide.has(k));b.onclick=()=>{hide.has(k)?hide.delete(k):hide.add(k);b.setAttribute('aria-pressed',hide.has(k));menu()};return b}));
+$('seat').replaceChildren(...SEATS.map((s,k)=>{const b=el('button','chip',s[i]);b.type='button';b.setAttribute('aria-pressed',k==seat);b.onclick=()=>{seat=k;[...$('seat').children].forEach(x=>x.setAttribute('aria-pressed',x==b));apercu()};return b}));
+const auj=dow(maintenant().jour),fj=new Intl.DateTimeFormat(L[i],{weekday:'long',timeZone:'UTC'});
+$('hrs').replaceChildren(...[1,2,3,4,5,6,0].map(k=>{const r=el('div','h'+(k==auj?' now':'')),h=HORAIRES[k],x=el('span','',h?h[0]+' – '+h[1]:T.off[i]);if(h)x.dir='ltr';r.append(el('span','',fj.format(new Date(Date.UTC(2026,1,1+k)))),x);return r}));
+const lk=(t,u,c)=>{const a=el('a','btn '+(c||''),t);a.href=u;if(u.startsWith('http')){a.target='_blank';a.rel='noopener'}return a};
+$('cta').replaceChildren(...[lk(T.dir[i],MAP,'fire'),TELEPHONE&&lk(T.call[i],'tel:'+TELEPHONE),lk('Instagram','https://www.instagram.com/'+INSTAGRAM)].filter(Boolean));
+menu();etat();heures()}
+
+LN.forEach((n,k)=>$('lang').add(new Option(n,k)));
+$('demo').hidden=!MAQUETTE;$('adr').textContent=ADRESSE;$('dmap').href=MAP;
+if(PHOTOS.accueil){$('hero').classList.add('photo');$('hero').style.backgroundImage=`url("${PHOTOS.accueil}")`;$('feu').remove()}
+{const n=maintenant();$('dt').min=n.jour;$('dt').value=n.min<1290?n.jour:plus(n.jour,1)}
+$('dt').onchange=()=>heures();$('tm').onchange=$('nm').oninput=apercu;
+$('mo').onclick=()=>{guests=Math.max(1,guests-1);apercu()};$('pl').onclick=()=>{guests=Math.min(30,guests+1);apercu()};
+$('send').onclick=()=>{const g=$('tm').value;heures(g);if($('err').textContent||!$('tm').value)return $('dt').focus();
+if(g!=$('tm').value)return;window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(texte()),'_blank','noopener')};
 $('lang').onchange=e=>{i=+e.target.value;draw()};
-const k=L.indexOf((navigator.language||'en').slice(0,2).toLowerCase());
-i=k<0?1:k;$('lang').value=i;draw();
-if(location.hash==='#menu')setTimeout(()=>$('menu').scrollIntoView(),300);
+{const k=L.indexOf((navigator.language||'en').slice(0,2).toLowerCase());i=k<0?1:k;$('lang').value=i}
+draw();setInterval(etat,60000);
+new IntersectionObserver(e=>$('dock').classList.toggle('cache',e[0].isIntersecting)).observe(document.querySelector('.acts'));
+if(location.hash)addEventListener('load',()=>{const c=document.querySelector(location.hash);if(c)c.scrollIntoView({behavior:'instant'})});
+
+/* ---------- Le feu ---------- */
+(()=>{const cv=$('feu');if(!cv)return;const x=cv.getContext('2d'),hero=$('hero'),sc=$('scene'),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,bx,by,bw,P=[],E=[],t=0,last=0,vis=true,raf=0;
+const sp=(a,b)=>{const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,a);r.addColorStop(.45,b);r.addColorStop(1,'rgba(120,30,5,0)');g.fillStyle=r;g.fillRect(0,0,64,64);return c};
+const chaud=sp('rgba(255,170,74,.4)','rgba(238,104,28,.17)'),rouge=sp('rgba(236,98,30,.34)','rgba(180,50,14,.14)');
+function taille(){const r=hero.getBoundingClientRect(),s=sc.getBoundingClientRect(),q=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*q;cv.height=H*q;x.setTransform(q,0,0,q,0,0);
+by=s.bottom-r.top-(s.height>300?92:30);bx=s.left-r.left+s.width/2;bw=Math.min(s.width*.62,330)}
+function pas(d){t+=d;const h=Math.min(sc.clientHeight,330)/228;
+for(let n=0;n<210*d||Math.random()<(210*d)%1;n++){if(P.length>230)break;const k=Math.random()*5|0,q=(k-2)/2.6,u=q+(Math.random()+Math.random()-1)*.2,f=.5+.5*Math.sin(t*(2.1+k*.5)+k*2.4),m=(1-q*q*.85)*(.72+.4*f);P.push({x:bx+u*bw/2,y:by-2,vx:-u*16,vy:-(75+85*m)*h,s:(13+17*m)*h,l:0,d:.45+Math.random()*1.05*m,c:Math.random()<.62})}
+if(Math.random()<5*d&&E.length<16)E.push({x:bx+(Math.random()-.5)*bw*.7,y:by-60,vx:(Math.random()-.5)*26,vy:-40-Math.random()*50,l:0,d:2+Math.random()*2});
+for(const p of P){p.l+=d;p.x+=(p.vx+Math.sin(t*5+p.y*.045)*15)*d;p.y+=p.vy*d}P=P.filter(p=>p.l<p.d);
+for(const e of E){e.l+=d;e.x+=(e.vx+Math.sin(t*2+e.y*.02)*14)*d;e.y+=e.vy*d}E=E.filter(e=>e.l<e.d)}
+function rr(a,b,w,h,r){x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h);x.fill()}
+function tasse(a,s,dir){x.save();x.translate(a,by-1);x.scale(s*dir,s);x.fillStyle='#6b4a33';x.fillRect(-17,-3,34,3);x.strokeStyle='#d9b48a';x.lineWidth=3.500;x.beginPath();x.arc(-13,-16,6,Math.PI*.5,Math.PI*1.500);x.stroke();const g=x.createLinearGradient(-13,0,13,0);g.addColorStop(0,'#b88f6c');g.addColorStop(1,'#ffe6c4');x.fillStyle=g;x.beginPath();x.moveTo(-13,-26);x.lineTo(13,-26);x.quadraticCurveTo(13,-3,4,-3);x.lineTo(-4,-3);x.quadraticCurveTo(-13,-3,-13,-26);x.fill();x.restore()}
+function dessin(){x.clearRect(0,0,W,H);const f=1+.05*Math.sin(t*7)+.04*Math.sin(t*11.300);
+let g=x.createRadialGradient(bx,by-50,10,bx,by-50,Math.max(W*.62,340)*f);g.addColorStop(0,'rgba(200,88,26,.62)');g.addColorStop(.45,'rgba(120,50,18,.34)');g.addColorStop(1,'rgba(60,25,10,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+x.globalCompositeOperation='lighter';for(const p of P){const k=p.l/p.d,s=p.s*(1-k*.78)*2;x.globalAlpha=Math.min(1,k*7)*(1-k)*.95;x.drawImage(p.c&&k<.6?chaud:rouge,p.x-s/2,p.y-s*.68,s,s*1.360)}
+x.fillStyle='#ffb35c';for(const e of E){x.globalAlpha=(1-e.l/e.d)*.9;x.beginPath();x.arc(e.x,e.y,1.500,0,7);x.fill()}
+x.globalAlpha=1;x.globalCompositeOperation='source-over';
+const tw=Math.min(bw*1.62,W-24);x.fillStyle='#3b2416';rr(bx-tw/2,by-2,tw,13,4);x.fillStyle='#0d0704';rr(bx-tw/2+12,by+11,tw-24,H>560&&W>899?70:20,2);
+g=x.createLinearGradient(bx-tw/2,0,bx+tw/2,0);g.addColorStop(0,'rgba(240,140,60,.1)');g.addColorStop(.5,'rgba(255,190,110,1)');g.addColorStop(1,'rgba(240,140,60,.1)');x.fillStyle=g;x.fillRect(bx-tw/2,by-2,tw,2.500);
+tasse(bx-tw*.41,1.150,1);tasse(bx+tw*.41,1.150,-1)}
+function boucle(n){raf=0;if(!vis||document.hidden)return;const d=Math.min((n-last)/1000||.016,.05);last=n;pas(d);dessin();raf=requestAnimationFrame(boucle)}
+const go=()=>{if(!raf&&!calme){last=performance.now();raf=requestAnimationFrame(boucle)}};
+const init=()=>{taille();P=[];E=[];for(let k=0;k<90;k++)pas(.02);dessin()};
+init();new ResizeObserver(init).observe(hero);
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)go()}).observe(hero);
+document.addEventListener('visibilitychange',go);go()})();
 </script>
 </body>
 </html>
